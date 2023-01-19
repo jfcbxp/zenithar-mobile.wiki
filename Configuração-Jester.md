@@ -1,3 +1,5 @@
+FROM > https://jestjs.io/docs/getting-started
+
 `yarn add --dev jest`
 
 --- package.json ---
