@@ -21,10 +21,18 @@ Após configurar o arquivo app.json:
 }
 `
 
-Executar o comando no terminal: (apenas gera o apk release)
+Instalar o pacote:
 
-`expo build:android -t apk`
+`npm install -g eas-cli`
 
-Para gerar o pacote a ser publicado na Google Play Store:
+Executar o comando de configuração do eas:
 
-`expo build:android -t app-bundle`
+`eas build:configure`
+
+Executar o comando no terminal: (para Android)
+
+`eas build --platform android`
+
+Executar o comando no terminal: (para IOS)
+
+`eas build --platform ios`
