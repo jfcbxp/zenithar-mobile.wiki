@@ -1,4 +1,9 @@
-Fonte: https://docs.expo.dev/archive/classic-updates/building-standalone-apps/
+Fonte:
+https://docs.expo.dev/archive/classic-updates/building-standalone-apps/
+
+https://docs.expo.dev/build/setup/
+
+--- --- --- --- --- --- --- --- ---
 
 Após configurar o arquivo app.json:
 
